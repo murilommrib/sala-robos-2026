@@ -27,14 +27,16 @@ def velas(c, agora, max_idade=240):
     try: bruto = json.load(open(fp))
     except Exception: bruto = {}
     baixado = bruto.pop("_baixado", 0)                 # hora do último download (dentro do arquivo)
-    rows = {int(k): v for k, v in bruto.items()}
+    rows = {int(k): v for k, v in bruto.items() if int(k) % 300 == 0}   # descarta as falsas já guardadas
     if time.time() - baixado > max_idade:
         try:
             url = "https://query1.finance.yahoo.com/v8/finance/chart/%s?range=5d&interval=5m" % urllib.request.quote(MERC[c])
             d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20))["chart"]["result"][0]
             q = d["indicators"]["quote"][0]
             for t, o, h, l, cl in zip(d["timestamp"], q["open"], q["high"], q["low"], q["close"]):
-                if None not in (o, h, l, cl) and t + 300 <= agora:          # só velas fechadas
+                # só velas fechadas e alinhadas em 5 min: o Yahoo devolve no fim a "vela" do último negócio
+                # (horário quebrado, O=H=L=C), que não é uma vela de 5 min e quebrava o padrão de 3 velas
+                if None not in (o, h, l, cl) and t % 300 == 0 and t + 300 <= agora:
                     rows[int(t)] = [o, h, l, cl]
             corte = agora - 40 * 86400
             rows = {t: v for t, v in rows.items() if t >= corte}
