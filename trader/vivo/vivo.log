@@ -300,3 +300,6 @@
 2026-12-04 05:01:16 Candela ETH vela 2026-12-04T04:00Z: ordem limitada de VENDA a 1588.42
 2026-12-04 06:01:14 Candela ETH vela 2026-12-04T05:00Z: ordem expirou sem executar
 2026-12-04 06:01:14 Candela ETH vela 2026-12-04T05:00Z: ordem limitada de VENDA a 1561.61
+2026-12-04 07:01:09 Candela ETH vela 2026-12-04T06:00Z: ordem expirou sem executar
+2026-12-04 07:01:09 Candela ETH vela 2026-12-04T06:00Z: executou venda a 1561.61
+2026-12-04 07:01:16 Mesa: configuração de VENDA em BTC a 5.148e+04 (stop 5.261e+04, alvo 4.979e+04)
