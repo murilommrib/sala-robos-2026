@@ -1,0 +1,567 @@
+{
+ "periodo_dados": [
+  "2020-03-21",
+  "2026-11-07"
+ ],
+ "referencias": {
+  "gestor": {
+   "completo": {
+    "total_pct": 1085.9,
+    "queda_pct": -40.3,
+    "sharpe": 1.29,
+    "pior_dia_pct": -14.5
+   },
+   "2020-2022": {
+    "total_pct": 501.1,
+    "queda_pct": -40.0,
+    "sharpe": 1.78,
+    "pior_dia_pct": -14.5
+   },
+   "2022": {
+    "total_pct": -30.1,
+    "queda_pct": -31.6,
+    "sharpe": -1.34,
+    "pior_dia_pct": -8.0
+   },
+   "2023-fim": {
+    "total_pct": 97.3,
+    "queda_pct": -31.7,
+    "sharpe": 0.81,
+    "pior_dia_pct": -7.9
+   },
+   "2025-fim": {
+    "total_pct": -17.3,
+    "queda_pct": -31.7,
+    "sharpe": -0.32,
+    "pior_dia_pct": -7.0
+   }
+  },
+  "carteira": {
+   "completo": {
+    "total_pct": 1258.9,
+    "queda_pct": -39.9,
+    "sharpe": 1.33,
+    "pior_dia_pct": -9.8
+   },
+   "2020-2022": {
+    "total_pct": 518.3,
+    "queda_pct": -39.8,
+    "sharpe": 1.77,
+    "pior_dia_pct": -9.8
+   },
+   "2022": {
+    "total_pct": -29.3,
+    "queda_pct": -33.6,
+    "sharpe": -1.32,
+    "pior_dia_pct": -7.0
+   },
+   "2023-fim": {
+    "total_pct": 119.8,
+    "queda_pct": -27.5,
+    "sharpe": 0.9,
+    "pior_dia_pct": -7.9
+   },
+   "2025-fim": {
+    "total_pct": -2.1,
+    "queda_pct": -21.3,
+    "sharpe": 0.07,
+    "pior_dia_pct": -5.9
+   }
+  },
+  "segurador": {
+   "completo": {
+    "total_pct": 1861.1,
+    "queda_pct": -84.4,
+    "sharpe": 0.96,
+    "pior_dia_pct": -30.9
+   },
+   "2020-2022": {
+    "total_pct": 810.1,
+    "queda_pct": -84.4,
+    "sharpe": 1.3,
+    "pior_dia_pct": -30.9
+   },
+   "2022": {
+    "total_pct": -68.6,
+    "queda_pct": -70.1,
+    "sharpe": -0.98,
+    "pior_dia_pct": -17.9
+   },
+   "2023-fim": {
+    "total_pct": 115.5,
+    "queda_pct": -68.3,
+    "sharpe": 0.63,
+    "pior_dia_pct": -16.0
+   },
+   "2025-fim": {
+    "total_pct": -50.7,
+    "queda_pct": -65.5,
+    "sharpe": -0.33,
+    "pior_dia_pct": -16.0
+   }
+  },
+  "tendo": {
+   "completo": {
+    "total_pct": 2631.0,
+    "queda_pct": -56.8,
+    "sharpe": 1.28,
+    "pior_dia_pct": -23.2
+   },
+   "2020-2022": {
+    "total_pct": 1140.8,
+    "queda_pct": -54.3,
+    "sharpe": 1.78,
+    "pior_dia_pct": -23.2
+   },
+   "2022": {
+    "total_pct": -41.9,
+    "queda_pct": -43.2,
+    "sharpe": -1.74,
+    "pior_dia_pct": -8.9
+   },
+   "2023-fim": {
+    "total_pct": 120.1,
+    "queda_pct": -43.7,
+    "sharpe": 0.76,
+    "pior_dia_pct": -11.9
+   },
+   "2025-fim": {
+    "total_pct": -14.1,
+    "queda_pct": -38.3,
+    "sharpe": -0.11,
+    "pior_dia_pct": -8.0
+   }
+  },
+  "semanal": {
+   "completo": {
+    "total_pct": 2966.9,
+    "queda_pct": -52.1,
+    "sharpe": 1.27,
+    "pior_dia_pct": -26.8
+   },
+   "2020-2022": {
+    "total_pct": 1242.3,
+    "queda_pct": -51.4,
+    "sharpe": 1.74,
+    "pior_dia_pct": -26.8
+   },
+   "2022": {
+    "total_pct": -41.8,
+    "queda_pct": -43.2,
+    "sharpe": -1.3,
+    "pior_dia_pct": -16.1
+   },
+   "2023-fim": {
+    "total_pct": 128.5,
+    "queda_pct": -38.1,
+    "sharpe": 0.79,
+    "pior_dia_pct": -12.0
+   },
+   "2025-fim": {
+    "total_pct": -8.3,
+    "queda_pct": -28.0,
+    "sharpe": -0.0,
+    "pior_dia_pct": -10.8
+   }
+  },
+  "calmo": {
+   "completo": {
+    "total_pct": 445.0,
+    "queda_pct": -53.2,
+    "sharpe": 0.89,
+    "pior_dia_pct": -11.3
+   },
+   "2020-2022": {
+    "total_pct": 154.1,
+    "queda_pct": -50.5,
+    "sharpe": 1.12,
+    "pior_dia_pct": -8.7
+   },
+   "2022": {
+    "total_pct": -39.6,
+    "queda_pct": -41.1,
+    "sharpe": -1.13,
+    "pior_dia_pct": -8.7
+   },
+   "2023-fim": {
+    "total_pct": 114.5,
+    "queda_pct": -53.2,
+    "sharpe": 0.72,
+    "pior_dia_pct": -11.3
+   },
+   "2025-fim": {
+    "total_pct": -30.6,
+    "queda_pct": -53.2,
+    "sharpe": -0.33,
+    "pior_dia_pct": -11.3
+   }
+  },
+  "extremo": {
+   "completo": {
+    "total_pct": 73.5,
+    "queda_pct": -40.7,
+    "sharpe": 0.42,
+    "pior_dia_pct": -20.7
+   },
+   "2020-2022": {
+    "total_pct": 74.2,
+    "queda_pct": -38.1,
+    "sharpe": 0.7,
+    "pior_dia_pct": -9.0
+   },
+   "2022": {
+    "total_pct": 7.3,
+    "queda_pct": -18.3,
+    "sharpe": 0.43,
+    "pior_dia_pct": -3.7
+   },
+   "2023-fim": {
+    "total_pct": -0.4,
+    "queda_pct": -38.6,
+    "sharpe": 0.13,
+    "pior_dia_pct": -20.7
+   },
+   "2025-fim": {
+    "total_pct": -26.0,
+    "queda_pct": -38.6,
+    "sharpe": -0.67,
+    "pior_dia_pct": -5.5
+   }
+  },
+  "bitao": {
+   "completo": {
+    "total_pct": 910.9,
+    "queda_pct": -62.3,
+    "sharpe": 0.89,
+    "pior_dia_pct": -14.5
+   },
+   "2020-2022": {
+    "total_pct": 186.5,
+    "queda_pct": -62.3,
+    "sharpe": 0.89,
+    "pior_dia_pct": -14.5
+   },
+   "2022": {
+    "total_pct": -47.0,
+    "queda_pct": -62.3,
+    "sharpe": -0.67,
+    "pior_dia_pct": -14.5
+   },
+   "2023-fim": {
+    "total_pct": 252.8,
+    "queda_pct": -42.2,
+    "sharpe": 0.94,
+    "pior_dia_pct": -12.2
+   },
+   "2025-fim": {
+    "total_pct": 39.8,
+    "queda_pct": -28.0,
+    "sharpe": 0.63,
+    "pior_dia_pct": -12.2
+   }
+  },
+  "vaivem": {
+   "completo": {
+    "total_pct": 652.7,
+    "queda_pct": -66.5,
+    "sharpe": 0.81,
+    "pior_dia_pct": -24.8
+   },
+   "2020-2022": {
+    "total_pct": 496.5,
+    "queda_pct": -53.2,
+    "sharpe": 1.23,
+    "pior_dia_pct": -24.8
+   },
+   "2022": {
+    "total_pct": -29.9,
+    "queda_pct": -53.2,
+    "sharpe": -0.27,
+    "pior_dia_pct": -16.7
+   },
+   "2023-fim": {
+    "total_pct": 26.2,
+    "queda_pct": -46.4,
+    "sharpe": 0.36,
+    "pior_dia_pct": -19.1
+   },
+   "2025-fim": {
+    "total_pct": 0.4,
+    "queda_pct": -33.9,
+    "sharpe": 0.25,
+    "pior_dia_pct": -19.1
+   }
+  }
+ },
+ "variantes": {
+  "A_50_200": {
+   "metricas": {
+    "completo": {
+     "total_pct": 307.4,
+     "queda_pct": -46.9,
+     "sharpe": 0.84,
+     "pior_dia_pct": -9.4
+    },
+    "2020-2022": {
+     "total_pct": 186.8,
+     "queda_pct": -37.9,
+     "sharpe": 1.31,
+     "pior_dia_pct": -9.4
+    },
+    "2022": {
+     "total_pct": -13.4,
+     "queda_pct": -32.8,
+     "sharpe": -0.23,
+     "pior_dia_pct": -9.4
+    },
+    "2023-fim": {
+     "total_pct": 42.0,
+     "queda_pct": -34.3,
+     "sharpe": 0.46,
+     "pior_dia_pct": -8.9
+    },
+    "2025-fim": {
+     "total_pct": -1.6,
+     "queda_pct": -21.6,
+     "sharpe": 0.11,
+     "pior_dia_pct": -8.9
+    }
+   },
+   "C1": false,
+   "C2": false,
+   "C3": true
+  },
+  "A_40_150": {
+   "metricas": {
+    "completo": {
+     "total_pct": 283.5,
+     "queda_pct": -42.9,
+     "sharpe": 0.8,
+     "pior_dia_pct": -9.3
+    },
+    "2020-2022": {
+     "total_pct": 158.4,
+     "queda_pct": -33.9,
+     "sharpe": 1.16,
+     "pior_dia_pct": -9.3
+    },
+    "2022": {
+     "total_pct": -10.0,
+     "queda_pct": -30.7,
+     "sharpe": -0.13,
+     "pior_dia_pct": -9.3
+    },
+    "2023-fim": {
+     "total_pct": 48.4,
+     "queda_pct": -31.0,
+     "sharpe": 0.5,
+     "pior_dia_pct": -8.9
+    },
+    "2025-fim": {
+     "total_pct": -5.3,
+     "queda_pct": -24.5,
+     "sharpe": 0.05,
+     "pior_dia_pct": -8.9
+    }
+   },
+   "C1": false,
+   "C2": false,
+   "C3": true
+  },
+  "A_60_250": {
+   "metricas": {
+    "completo": {
+     "total_pct": 268.2,
+     "queda_pct": -47.1,
+     "sharpe": 0.81,
+     "pior_dia_pct": -9.4
+    },
+    "2020-2022": {
+     "total_pct": 196.8,
+     "queda_pct": -35.7,
+     "sharpe": 1.39,
+     "pior_dia_pct": -9.4
+    },
+    "2022": {
+     "total_pct": -13.8,
+     "queda_pct": -32.3,
+     "sharpe": -0.26,
+     "pior_dia_pct": -9.4
+    },
+    "2023-fim": {
+     "total_pct": 24.1,
+     "queda_pct": -39.3,
+     "sharpe": 0.34,
+     "pior_dia_pct": -8.9
+    },
+    "2025-fim": {
+     "total_pct": -0.1,
+     "queda_pct": -17.9,
+     "sharpe": 0.14,
+     "pior_dia_pct": -8.9
+    }
+   },
+   "C1": false,
+   "C2": false,
+   "C3": true
+  },
+  "A_50_200_custo2x": {
+   "metricas": {
+    "completo": {
+     "total_pct": 244.2,
+     "queda_pct": -50.1,
+     "sharpe": 0.76,
+     "pior_dia_pct": -9.4
+    },
+    "2020-2022": {
+     "total_pct": 171.6,
+     "queda_pct": -40.0,
+     "sharpe": 1.25,
+     "pior_dia_pct": -9.4
+    },
+    "2022": {
+     "total_pct": -15.9,
+     "queda_pct": -34.1,
+     "sharpe": -0.31,
+     "pior_dia_pct": -9.4
+    },
+    "2023-fim": {
+     "total_pct": 26.7,
+     "queda_pct": -35.9,
+     "sharpe": 0.36,
+     "pior_dia_pct": -8.9
+    },
+    "2025-fim": {
+     "total_pct": -6.3,
+     "queda_pct": -22.9,
+     "sharpe": 0.02,
+     "pior_dia_pct": -8.9
+    }
+   },
+   "C1": false,
+   "C2": false,
+   "C3": true
+  },
+  "A_50_200_sem_freio": {
+   "metricas": {
+    "completo": {
+     "total_pct": 588.7,
+     "queda_pct": -49.5,
+     "sharpe": 0.97,
+     "pior_dia_pct": -15.1
+    },
+    "2020-2022": {
+     "total_pct": 378.6,
+     "queda_pct": -43.6,
+     "sharpe": 1.49,
+     "pior_dia_pct": -15.1
+    },
+    "2022": {
+     "total_pct": -13.6,
+     "queda_pct": -35.8,
+     "sharpe": -0.15,
+     "pior_dia_pct": -9.4
+    },
+    "2023-fim": {
+     "total_pct": 43.9,
+     "queda_pct": -35.1,
+     "sharpe": 0.46,
+     "pior_dia_pct": -8.9
+    },
+    "2025-fim": {
+     "total_pct": -1.7,
+     "queda_pct": -21.9,
+     "sharpe": 0.12,
+     "pior_dia_pct": -8.9
+    }
+   },
+   "C1": false,
+   "C2": false,
+   "C3": true
+  },
+  "B_50_200": {
+   "metricas": {
+    "completo": {
+     "total_pct": 215.4,
+     "queda_pct": -58.8,
+     "sharpe": 0.73,
+     "pior_dia_pct": -10.4
+    },
+    "2020-2022": {
+     "total_pct": 168.4,
+     "queda_pct": -44.3,
+     "sharpe": 1.32,
+     "pior_dia_pct": -10.4
+    },
+    "2022": {
+     "total_pct": -31.9,
+     "queda_pct": -39.4,
+     "sharpe": -1.59,
+     "pior_dia_pct": -7.5
+    },
+    "2023-fim": {
+     "total_pct": 17.5,
+     "queda_pct": -46.0,
+     "sharpe": 0.29,
+     "pior_dia_pct": -9.4
+    },
+    "2025-fim": {
+     "total_pct": -37.0,
+     "queda_pct": -45.6,
+     "sharpe": -0.81,
+     "pior_dia_pct": -9.4
+    }
+   },
+   "C1": false,
+   "C2": false,
+   "C3": false
+  },
+  "B_50_200_custo2x": {
+   "metricas": {
+    "completo": {
+     "total_pct": 147.3,
+     "queda_pct": -62.9,
+     "sharpe": 0.6,
+     "pior_dia_pct": -10.4
+    },
+    "2020-2022": {
+     "total_pct": 149.3,
+     "queda_pct": -46.9,
+     "sharpe": 1.24,
+     "pior_dia_pct": -10.4
+    },
+    "2022": {
+     "total_pct": -34.3,
+     "queda_pct": -41.2,
+     "sharpe": -1.75,
+     "pior_dia_pct": -7.5
+    },
+    "2023-fim": {
+     "total_pct": -0.8,
+     "queda_pct": -49.4,
+     "sharpe": 0.14,
+     "pior_dia_pct": -9.4
+    },
+    "2025-fim": {
+     "total_pct": -41.3,
+     "queda_pct": -47.5,
+     "sharpe": -0.96,
+     "pior_dia_pct": -9.4
+    }
+   },
+   "C1": false,
+   "C2": false,
+   "C3": false
+  }
+ },
+ "dias_por_regime": {
+  "alta": 927,
+  "baixa": 692,
+  "lateral": 804
+ },
+ "regime_ontem": "baixa",
+ "C4": false,
+ "C5": false,
+ "C6": false,
+ "aprovado": false
+}
