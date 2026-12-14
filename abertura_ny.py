@@ -81,9 +81,22 @@ def sessao(bs, fim_sessao):
         return op
     return None
 
+def _dia_ny(t_in):
+    return dt.datetime.fromtimestamp(t_in - 300, NY).date().isoformat()
+
 def rodar(st, agora):
+    """Correção de 14/12/2026 (bug, não muda a regra): o Yahoo devolve as mesmas velas com diferenças de
+    1 tick a cada download, então uma operação no limite (ES de 11/12) aparecia e sumia a cada 5 min,
+    e o diário a registrava de novo toda vez. Agora o resultado de cada dia já fechado fica guardado
+    ("fechados") e nunca é recalculado; isso também evita perder dias quando as velas passam de 40 dias."""
     agora_ny = dt.datetime.fromtimestamp(agora, NY)
+    hoje = agora_ny.date()
     ini = dt.date.fromisoformat(INICIO)
+    ant = (st["robos"].get("aberturany") or {}).get("oficial") or {}
+    fech = {k: dict(v) for k, v in (ant.get("fechados") or {}).items()}
+    if not fech:                                                       # 1ª vez: parte das operações já registradas
+        for x in ant.get("trades", []):
+            fech.setdefault(_dia_ny(x[0]), {})[x[7]] = list(x)
     eqs, trades, pos = {c: 1.0 for c in MERC}, [], {}
     dias_eq = {(ini - dt.timedelta(days=1)).isoformat(): 1.0}
     por_dia = {c: {} for c in MERC}
@@ -92,26 +105,36 @@ def rodar(st, agora):
             x = dt.datetime.fromtimestamp(t, NY)
             if x.date() >= ini: por_dia[c].setdefault(x.date(), []).append((x, o, h, l, cl))
     d = ini
-    while d <= agora_ny.date():
+    while d <= hoje:
+        ds = d.isoformat()
         aberto_hoje = {}
         for c in MERC:
-            bs = por_dia[c].get(d)
-            if not bs: continue
-            fim = d < agora_ny.date() or agora_ny.hour >= FIM_H
-            op = sessao(bs, fim)
-            if not op: continue
-            dist = abs(op["e"] - op["sp"]) / op["e"]
-            tam = min(ALAV_MAX, RISCO / dist) if dist else 0                   # fração da metade do capital
-            if op["x"] is not None:
-                net = tam * (op["lado"] * (op["x"] / op["e"] - 1) - 2 * CUSTO)
-                eqs[c] *= 1 + net
-                trades.append([op["t_in"], op["t_out"], op["lado"], round(op["e"], 2), round(op["x"], 2), op["como"], round(net, 6), c])
+            if ds in fech and c in fech[ds]:                           # dia fechado: usa o que foi guardado
+                row = fech[ds][c]
             else:
-                aberto_hoje[c] = tam * (op["lado"] * (op["ultimo"] / op["e"] - 1) - CUSTO)
-                pos[c] = {"lado": op["lado"], "e": op["e"], "sp": op["sp"], "tp": op["tp"], "tam": tam}
-        dias_eq[d.isoformat()] = sum(eqs[c] * (1 + aberto_hoje.get(c, 0)) for c in MERC) / len(MERC)
+                bs = por_dia[c].get(d)
+                row = None
+                op = sessao(bs, d < hoje or agora_ny.hour >= FIM_H) if bs else None
+                if op:
+                    dist = abs(op["e"] - op["sp"]) / op["e"]
+                    tam = min(ALAV_MAX, RISCO / dist) if dist else 0           # fração da metade do capital
+                    if op["x"] is not None:
+                        net = tam * (op["lado"] * (op["x"] / op["e"] - 1) - 2 * CUSTO)
+                        row = [op["t_in"], op["t_out"], op["lado"], round(op["e"], 2), round(op["x"], 2), op["como"], round(net, 6), c]
+                    else:
+                        aberto_hoje[c] = tam * (op["lado"] * (op["ultimo"] / op["e"] - 1) - CUSTO)
+                        pos[c] = {"lado": op["lado"], "e": op["e"], "sp": op["sp"], "tp": op["tp"], "tam": tam}
+                # guarda só quando o dia acabou e as velas da sessão chegaram (ou o dia já é antigo)
+                completo = bool(bs) and any(b[0].hour >= FIM_H - 1 and b[0].minute >= 55 for b in bs)
+                if d < hoje and (completo or (hoje - d).days >= 4) and c not in aberto_hoje:
+                    fech.setdefault(ds, {})[c] = row
+            if row:
+                eqs[c] *= 1 + row[6]
+                trades.append(row)
+        dias_eq[ds] = sum(eqs[c] * (1 + aberto_hoje.get(c, 0)) for c in MERC) / len(MERC)
         d += dt.timedelta(days=1)
-    of = {"dias": dias_eq, "pos": pos, "ordens": {}, "trades": trades, "perdidos": []}
+    trades.sort(key=lambda x: (x[1], x[7]))
+    of = {"dias": dias_eq, "pos": pos, "ordens": {}, "trades": trades, "perdidos": [], "fechados": fech}
     st["robos"]["aberturany"] = {"oficial": of, "ideal": of}
 
 def resumo(st):
