@@ -971,3 +971,5 @@
 2026-12-17 12:01:11 Candela ETH vela 2026-12-17T11:00Z: ordem limitada de COMPRA a 1427.10
 2026-12-17 13:01:18 Candela ETH vela 2026-12-17T12:00Z: ordem limitada de COMPRA a 1433.69
 2026-12-17 14:01:20 Candela ETH vela 2026-12-17T13:00Z: ordem limitada de COMPRA a 1439.96
+2026-12-17 15:01:34 Candela ETH vela 2026-12-17T14:00Z: executou compra a 1439.96
+2026-12-17 15:01:39 Mesa: configuração de COMPRA em BTC a 4.601e+04 (stop 4.551e+04, alvo 4.674e+04)
