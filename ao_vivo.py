@@ -256,6 +256,12 @@ def resumo_vivo(st, merc, est_sala):
     except Exception:
         pass
     try:
+        import conjunto as CJ
+        if CJ.RID in out["robos"]:
+            out["robos"][CJ.RID].update(CJ.resumo(st))
+    except Exception:
+        pass
+    try:
         import abertura_ny as ANY
         if "aberturany" in out["robos"]:
             out["robos"]["aberturany"].update(ANY.resumo(st))
@@ -345,6 +351,11 @@ def rodar():
                 log("Abertura NY %s: saiu por %s (%+.2f%%)" % (x[7], x[5], 100 * x[6]))
         except Exception as e:
             log("abertura NY: erro %r (os outros robôs seguem normais)" % (e,))
+        try:
+            import conjunto as CJ, experimentos as EX3
+            CJ.rodar(st, agora_s(), EX3.velas(agora_s()))
+        except Exception as e:
+            log("conjunto: erro %r (os outros robôs seguem normais)" % (e,))
         try:
             import mesa as MESA
             n0 = len((st.get("mesa") or {}).get("setups", []))
