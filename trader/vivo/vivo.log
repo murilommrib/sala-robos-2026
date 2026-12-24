@@ -1043,3 +1043,4 @@
 2026-12-23 22:01:12 Candela ETH vela 2026-12-23T21:00Z: ordem expirou sem executar
 2026-12-24 05:31:09 Mesa: configuração de COMPRA em ETH a 1541 (stop 1530, alvo 1557)
 2026-12-24 10:01:15 Candela ETH vela 2026-12-24T09:00Z: ordem limitada de COMPRA a 1566.49
+2026-12-24 11:01:14 Candela ETH vela 2026-12-24T10:00Z: executou compra a 1566.49
