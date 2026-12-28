@@ -1,6 +1,44 @@
 {
- "quando": "2026-12-28T09:54Z",
+ "quando": "2026-12-28T09:57Z",
  "aviso": "Estudo de dados; nenhuma ordem real.",
+ "tabelas": [
+  {
+   "id": "constituents",
+   "linhas": 504,
+   "cabecalho": [
+    [
+     "Symbol",
+     "Security",
+     "GICS Sector",
+     "GICS Sub-Industry",
+     "Headquarters Location",
+     "Date added",
+     "CIK",
+     "Founded"
+    ],
+    [
+     "MMM",
+     "3M",
+     "Industrials",
+     "Industrial Conglomerates",
+     "Saint Paul, Minnesota",
+     "1957-03-04",
+     "0000066740",
+     "1902"
+    ],
+    [
+     "AOS",
+     "A. O. Smith",
+     "Industrials",
+     "Building Products",
+     "Milwaukee, Wisconsin",
+     "2017-07-26",
+     "0000091142",
+     "1916"
+    ]
+   ]
+  }
+ ],
  "sp500": {
   "atuais": 503,
   "mudancas_listadas": 0,
