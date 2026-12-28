@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-28T10:01Z",
+ "quando": "2026-12-28T10:02Z",
  "aviso": "Estudo de dados; nenhuma ordem real.",
  "tabelas": [
   {
@@ -64,68 +64,733 @@
   "mudancas_por_ano": {},
   "mais_antiga": null
  },
- "fonte_alternativa": {
-  "api_repo": [
-   ".gitignore",
-   "CLAUDE.md",
-   "LICENSE",
-   "README.md",
-   "S&P 500 Current Components.csv",
-   "S&P 500 Historical Components.csv",
-   "S&P 500 Ticker Intervals.csv",
-   "archive",
-   "inputs",
-   "notebooks",
-   "requirements.txt",
-   "wikipedia"
-  ]
+ "fonte_historica": {
+  "repo": "github.com/fja05680/sp500",
+  "arquivo": "S&P 500 Ticker Intervals.csv",
+  "cabecalho": [
+   "ticker",
+   "company",
+   "start_date",
+   "end_date"
+  ],
+  "linhas": 1421,
+  "exemplo": [
+   [
+    "A",
+    "Agilent Technologies",
+    "2000-06-05",
+    ""
+   ],
+   [
+    "AA",
+    "Alcoa Inc.",
+    "1996-01-02",
+    "2016-11-01"
+   ],
+   [
+    "AAL",
+    "Alexander & Alexander Services",
+    "1996-01-02",
+    "1997-01-15"
+   ]
+  ],
+  "inicio_mais_antigo": "1996-01-02"
  },
  "saidas_2015_2026": {
-  "total": 0,
-  "testadas": 0,
-  "com_precos": 0,
-  "lista": []
+  "total": 311,
+  "testadas": 60,
+  "com_precos": 21,
+  "lista": [
+   {
+    "data": "2021-08-03",
+    "entrou": "",
+    "saiu": "LB",
+    "yahoo": {
+     "ok": true,
+     "de": "2024-06",
+     "ate": "2026-12",
+     "meses": 132
+    }
+   },
+   {
+    "data": "2016-06-24",
+    "entrou": "",
+    "saiu": "CVC",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2022-11-08",
+    "entrou": "",
+    "saiu": "NLOK",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2026-12-21",
+    "entrou": "",
+    "saiu": "ARE",
+    "yahoo": {
+     "ok": true,
+     "de": "1997-06",
+     "ate": "2026-12",
+     "meses": 356
+    }
+   },
+   {
+    "data": "2019-10-18",
+    "entrou": "",
+    "saiu": "BHGE",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2017-08-01",
+    "entrou": "",
+    "saiu": "TSO",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2026-06-30",
+    "entrou": "",
+    "saiu": "CAG",
+    "yahoo": {
+     "ok": true,
+     "de": "1984-12",
+     "ate": "2026-12",
+     "meses": 170
+    }
+   },
+   {
+    "data": "2026-03-23",
+    "entrou": "",
+    "saiu": "MOH",
+    "yahoo": {
+     "ok": true,
+     "de": "2003-08",
+     "ate": "2026-12",
+     "meses": 282
+    }
+   },
+   {
+    "data": "2015-04-07",
+    "entrou": "",
+    "saiu": "WIN",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2026-08-18",
+    "entrou": "",
+    "saiu": "AVB",
+    "yahoo": {
+     "ok": true,
+     "de": "2026-08",
+     "ate": "2026-08",
+     "meses": 1
+    }
+   },
+   {
+    "data": "2015-01-27",
+    "entrou": "",
+    "saiu": "SWY",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2022-06-09",
+    "entrou": "",
+    "saiu": "FB",
+    "yahoo": {
+     "ok": true,
+     "de": "2025-06",
+     "ate": "2026-12",
+     "meses": 378
+    }
+   },
+   {
+    "data": "2017-08-08",
+    "entrou": "",
+    "saiu": "AN",
+    "yahoo": {
+     "ok": true,
+     "de": "1990-06",
+     "ate": "2026-12",
+     "meses": 440
+    }
+   },
+   {
+    "data": "2016-02-01",
+    "entrou": "",
+    "saiu": "BRCM",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2015-08-31",
+    "entrou": "",
+    "saiu": "PLL",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2016-02-22",
+    "entrou": "",
+    "saiu": "PCL",
+    "yahoo": {
+     "ok": true,
+     "de": "2025-08",
+     "ate": "2026-12",
+     "meses": 351
+    }
+   },
+   {
+    "data": "2018-01-03",
+    "entrou": "",
+    "saiu": "BCR",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2023-05-04",
+    "entrou": "",
+    "saiu": "FRC",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2016-06-03",
+    "entrou": "",
+    "saiu": "BXLT",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2016-12-07",
+    "entrou": "",
+    "saiu": "UA.C",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2018-03-19",
+    "entrou": "",
+    "saiu": "PDCO",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2015-03-23",
+    "entrou": "",
+    "saiu": "AVP",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2019-12-05",
+    "entrou": "",
+    "saiu": "VIAB",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2017-10-31",
+    "entrou": "",
+    "saiu": "COH",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2025-11-11",
+    "entrou": "",
+    "saiu": "FI",
+    "yahoo": {
+     "ok": false,
+     "motivo": "sem dados"
+    }
+   },
+   {
+    "data": "2018-06-18",
+    "entrou": "",
+    "saiu": "AYI",
+    "yahoo": {
+     "ok": true,
+     "de": "2002-01",
+     "ate": "2026-12",
+     "meses": 301
+    }
+   },
+   {
+    "data": "2020-01-28",
+    "entrou": "",
+    "saiu": "WCG",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2022-01-10",
+    "entrou": "",
+    "saiu": "WLTW",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2022-10-12",
+    "entrou": "",
+    "saiu": "NLSN",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2016-05-23",
+    "entrou": "",
+    "saiu": "ARG",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2015-07-09",
+    "entrou": "",
+    "saiu": "FDO",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2019-08-09",
+    "entrou": "",
+    "saiu": "APC",
+    "yahoo": {
+     "ok": true,
+     "de": "2026-02",
+     "ate": "2026-12",
+     "meses": 219
+    }
+   },
+   {
+    "data": "2017-03-20",
+    "entrou": "",
+    "saiu": "URBN",
+    "yahoo": {
+     "ok": true,
+     "de": "1993-12",
+     "ate": "2026-12",
+     "meses": 398
+    }
+   },
+   {
+    "data": "2016-07-06",
+    "entrou": "",
+    "saiu": "CPGX",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2015-09-03",
+    "entrou": "",
+    "saiu": "HSP",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2024-12-23",
+    "entrou": "",
+    "saiu": "CTLT",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2026-09-21",
+    "entrou": "",
+    "saiu": "TTD",
+    "yahoo": {
+     "ok": true,
+     "de": "2016-10",
+     "ate": "2026-12",
+     "meses": 124
+    }
+   },
+   {
+    "data": "2015-12-14",
+    "entrou": "",
+    "saiu": "CMCSK",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2021-03-22",
+    "entrou": "",
+    "saiu": "VNT",
+    "yahoo": {
+     "ok": true,
+     "de": "2020-09",
+     "ate": "2026-12",
+     "meses": 328
+    }
+   },
+   {
+    "data": "2020-06-22",
+    "entrou": "",
+    "saiu": "JWN",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2020-04-03",
+    "entrou": "",
+    "saiu": "UTX",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2022-10-03",
+    "entrou": "",
+    "saiu": "DRE",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2016-05-31",
+    "entrou": "",
+    "saiu": "CCE",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2024-03-18",
+    "entrou": "",
+    "saiu": "WHR",
+    "yahoo": {
+     "ok": true,
+     "de": "1984-11",
+     "ate": "2026-12",
+     "meses": 170
+    }
+   },
+   {
+    "data": "2026-08-05",
+    "entrou": "",
+    "saiu": "EA",
+    "yahoo": {
+     "ok": true,
+     "de": "2026-08",
+     "ate": "2026-08",
+     "meses": 1
+    }
+   },
+   {
+    "data": "2024-11-26",
+    "entrou": "",
+    "saiu": "MRO",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2016-04-04",
+    "entrou": "",
+    "saiu": "CAM",
+    "yahoo": {
+     "ok": true,
+     "de": "2025-10",
+     "ate": "2026-12",
+     "meses": 308
+    }
+   },
+   {
+    "data": "2016-09-06",
+    "entrou": "",
+    "saiu": "TYC",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2017-07-26",
+    "entrou": "",
+    "saiu": "BBBY",
+    "yahoo": {
+     "ok": true,
+     "de": "2026-07",
+     "ate": "2026-12",
+     "meses": 113
+    }
+   },
+   {
+    "data": "2024-04-03",
+    "entrou": "",
+    "saiu": "VFC",
+    "yahoo": {
+     "ok": true,
+     "de": "1984-12",
+     "ate": "2026-12",
+     "meses": 170
+    }
+   },
+   {
+    "data": "2016-03-30",
+    "entrou": "",
+    "saiu": "ESV",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2017-09-18",
+    "entrou": "",
+    "saiu": "SPLS",
+    "yahoo": {
+     "ok": true,
+     "de": "2026-01",
+     "ate": "2026-12",
+     "meses": 237
+    }
+   },
+   {
+    "data": "2019-08-08",
+    "entrou": "",
+    "saiu": "TMK",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2024-03-04",
+    "entrou": "",
+    "saiu": "PEAK",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2019-01-02",
+    "entrou": "",
+    "saiu": "KORS",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2017-07-26",
+    "entrou": "",
+    "saiu": "RIG",
+    "yahoo": {
+     "ok": true,
+     "de": "1993-06",
+     "ate": "2026-12",
+     "meses": 404
+    }
+   },
+   {
+    "data": "2024-12-23",
+    "entrou": "",
+    "saiu": "QRVO",
+    "yahoo": {
+     "ok": true,
+     "de": "2026-10",
+     "ate": "2026-10",
+     "meses": 1
+    }
+   },
+   {
+    "data": "2026-01-14",
+    "entrou": "",
+    "saiu": "MMC",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2019-12-10",
+    "entrou": "",
+    "saiu": "JEC",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   },
+   {
+    "data": "2016-07-01",
+    "entrou": "",
+    "saiu": "GAS",
+    "yahoo": {
+     "ok": false,
+     "motivo": "HTTP Error 404: Not Found"
+    }
+   }
+  ]
  },
  "atuais_amostra": {
   "testadas": 40,
   "com_precos": 40,
   "com_10_anos": 40,
   "lista": {
-   "EMR": {
+   "NOW": {
+    "ok": true,
+    "de": "2012-07",
+    "ate": "2026-12",
+    "meses": 175
+   },
+   "CF": {
+    "ok": true,
+    "de": "2005-09",
+    "ate": "2026-12",
+    "meses": 257
+   },
+   "PNR": {
+    "ok": true,
+    "de": "1984-11",
+    "ate": "2026-12",
+    "meses": 170
+   },
+   "SPGI": {
+    "ok": true,
+    "de": "1973-02",
+    "ate": "2026-12",
+    "meses": 217
+   },
+   "GLW": {
     "ok": true,
     "de": "1984-12",
     "ate": "2026-12",
     "meses": 170
    },
-   "WAT": {
-    "ok": true,
-    "de": "1995-12",
-    "ate": "2026-12",
-    "meses": 374
-   },
-   "CDNS": {
-    "ok": true,
-    "de": "1987-06",
-    "ate": "2026-12",
-    "meses": 160
-   },
-   "FOX": {
-    "ok": true,
-    "de": "2019-03",
-    "ate": "2026-12",
-    "meses": 408
-   },
-   "NTRS": {
+   "ADM": {
     "ok": true,
     "de": "1984-12",
     "ate": "2026-12",
     "meses": 170
    },
-   "AXP": {
+   "MPC": {
+    "ok": true,
+    "de": "2011-07",
+    "ate": "2026-12",
+    "meses": 187
+   },
+   "DHI": {
+    "ok": true,
+    "de": "1992-07",
+    "ate": "2026-12",
+    "meses": 415
+   },
+   "KEY": {
+    "ok": true,
+    "de": "1987-11",
+    "ate": "2026-12",
+    "meses": 158
+   },
+   "IP": {
+    "ok": true,
+    "de": "1962-01",
+    "ate": "2026-12",
+    "meses": 261
+   },
+   "TRMB": {
+    "ok": true,
+    "de": "1990-08",
+    "ate": "2026-12",
+    "meses": 438
+   },
+   "EVRG": {
+    "ok": true,
+    "de": "1984-11",
+    "ate": "2026-12",
+    "meses": 170
+   },
+   "PEG": {
+    "ok": true,
+    "de": "1985-01",
+    "ate": "2026-12",
+    "meses": 169
+   },
+   "HLT": {
+    "ok": true,
+    "de": "2014-01",
+    "ate": "2026-12",
+    "meses": 157
+   },
+   "DLTR": {
+    "ok": true,
+    "de": "1995-04",
+    "ate": "2026-12",
+    "meses": 382
+   },
+   "MU": {
     "ok": true,
     "de": "1984-12",
     "ate": "2026-12",
     "meses": 170
+   },
+   "ZBH": {
+    "ok": true,
+    "de": "2001-08",
+    "ate": "2026-12",
+    "meses": 306
    },
    "AMAT": {
     "ok": true,
@@ -133,77 +798,17 @@
     "ate": "2026-12",
     "meses": 170
    },
-   "STT": {
+   "BIIB": {
     "ok": true,
-    "de": "1984-12",
+    "de": "1991-10",
     "ate": "2026-12",
-    "meses": 170
+    "meses": 424
    },
-   "KLAC": {
+   "JKHY": {
     "ok": true,
-    "de": "1980-10",
+    "de": "1985-11",
     "ate": "2026-12",
-    "meses": 186
-   },
-   "ADSK": {
-    "ok": true,
-    "de": "1985-06",
-    "ate": "2026-12",
-    "meses": 168
-   },
-   "FAST": {
-    "ok": true,
-    "de": "1987-08",
-    "ate": "2026-12",
-    "meses": 159
-   },
-   "MRVL": {
-    "ok": true,
-    "de": "2000-07",
-    "ate": "2026-12",
-    "meses": 319
-   },
-   "AME": {
-    "ok": true,
-    "de": "1985-01",
-    "ate": "2026-12",
-    "meses": 169
-   },
-   "VTR": {
-    "ok": true,
-    "de": "1997-06",
-    "ate": "2026-12",
-    "meses": 356
-   },
-   "IRM": {
-    "ok": true,
-    "de": "1996-02",
-    "ate": "2026-12",
-    "meses": 372
-   },
-   "CME": {
-    "ok": true,
-    "de": "2003-01",
-    "ate": "2026-12",
-    "meses": 289
-   },
-   "MO": {
-    "ok": true,
-    "de": "1985-01",
-    "ate": "2026-12",
-    "meses": 169
-   },
-   "AJG": {
-    "ok": true,
-    "de": "1984-12",
-    "ate": "2026-12",
-    "meses": 170
-   },
-   "HIG": {
-    "ok": true,
-    "de": "1996-01",
-    "ate": "2026-12",
-    "meses": 373
+    "meses": 166
    },
    "GM": {
     "ok": true,
@@ -211,125 +816,119 @@
     "ate": "2026-12",
     "meses": 194
    },
-   "APO": {
-    "ok": true,
-    "de": "2011-04",
-    "ate": "2026-12",
-    "meses": 190
-   },
-   "CPRT": {
-    "ok": true,
-    "de": "1994-04",
-    "ate": "2026-12",
-    "meses": 394
-   },
-   "T": {
-    "ok": true,
-    "de": "1983-11",
-    "ate": "2026-12",
-    "meses": 174
-   },
-   "LEN": {
-    "ok": true,
-    "de": "1980-03",
-    "ate": "2026-12",
-    "meses": 189
-   },
-   "GPN": {
-    "ok": true,
-    "de": "2001-02",
-    "ate": "2026-12",
-    "meses": 312
-   },
-   "AMGN": {
-    "ok": true,
-    "de": "1984-12",
-    "ate": "2026-12",
-    "meses": 170
-   },
-   "SYK": {
-    "ok": true,
-    "de": "1984-12",
-    "ate": "2026-12",
-    "meses": 170
-   },
-   "LOW": {
-    "ok": true,
-    "de": "1984-12",
-    "ate": "2026-12",
-    "meses": 170
-   },
-   "XYZ": {
-    "ok": true,
-    "de": "2015-12",
-    "ate": "2026-12",
-    "meses": 134
-   },
-   "COIN": {
-    "ok": true,
-    "de": "2021-04",
-    "ate": "2026-12",
-    "meses": 299
-   },
-   "NDAQ": {
-    "ok": true,
-    "de": "2002-07",
-    "ate": "2026-12",
-    "meses": 295
-   },
-   "MSCI": {
-    "ok": true,
-    "de": "2007-12",
-    "ate": "2026-12",
-    "meses": 230
-   },
-   "APH": {
-    "ok": true,
-    "de": "1991-12",
-    "ate": "2026-12",
-    "meses": 422
-   },
-   "MAR": {
-    "ok": true,
-    "de": "1998-04",
-    "ate": "2026-12",
-    "meses": 346
-   },
-   "MAS": {
-    "ok": true,
-    "de": "1984-12",
-    "ate": "2026-12",
-    "meses": 170
-   },
-   "BEN": {
-    "ok": true,
-    "de": "1984-12",
-    "ate": "2026-12",
-    "meses": 170
-   },
-   "AIG": {
+   "CASY": {
     "ok": true,
     "de": "1985-01",
     "ate": "2026-12",
     "meses": 169
    },
-   "YUM": {
+   "RSG": {
     "ok": true,
-    "de": "1997-10",
+    "de": "1998-07",
     "ate": "2026-12",
-    "meses": 352
+    "meses": 343
    },
-   "COHR": {
+   "CDNS": {
     "ok": true,
-    "de": "1987-10",
+    "de": "1987-06",
     "ate": "2026-12",
-    "meses": 158
+    "meses": 160
    },
-   "AEP": {
+   "VMC": {
     "ok": true,
-    "de": "1985-01",
+    "de": "1984-11",
     "ate": "2026-12",
-    "meses": 169
+    "meses": 170
+   },
+   "IBKR": {
+    "ok": true,
+    "de": "2007-06",
+    "ate": "2026-12",
+    "meses": 236
+   },
+   "GPC": {
+    "ok": true,
+    "de": "1984-12",
+    "ate": "2026-12",
+    "meses": 170
+   },
+   "AMZN": {
+    "ok": true,
+    "de": "1997-06",
+    "ate": "2026-12",
+    "meses": 356
+   },
+   "WSM": {
+    "ok": true,
+    "de": "1983-07",
+    "ate": "2026-12",
+    "meses": 175
+   },
+   "OXY": {
+    "ok": true,
+    "de": "1984-12",
+    "ate": "2026-12",
+    "meses": 170
+   },
+   "APTV": {
+    "ok": true,
+    "de": "2011-12",
+    "ate": "2026-12",
+    "meses": 182
+   },
+   "RKT": {
+    "ok": true,
+    "de": "2020-08",
+    "ate": "2026-12",
+    "meses": 335
+   },
+   "LIN": {
+    "ok": true,
+    "de": "1992-07",
+    "ate": "2026-12",
+    "meses": 415
+   },
+   "MTB": {
+    "ok": true,
+    "de": "1984-12",
+    "ate": "2026-12",
+    "meses": 170
+   },
+   "STX": {
+    "ok": true,
+    "de": "2003-01",
+    "ate": "2026-12",
+    "meses": 289
+   },
+   "SWK": {
+    "ok": true,
+    "de": "1984-12",
+    "ate": "2026-12",
+    "meses": 170
+   },
+   "ECL": {
+    "ok": true,
+    "de": "1984-11",
+    "ate": "2026-12",
+    "meses": 170
+   },
+   "EG": {
+    "ok": true,
+    "de": "1995-11",
+    "ate": "2026-12",
+    "meses": 375
+   },
+   "PAYX": {
+    "ok": true,
+    "de": "1984-11",
+    "ate": "2026-12",
+    "meses": 170
+   },
+   "EXE": {
+    "ok": true,
+    "de": "2021-02",
+    "ate": "2026-12",
+    "meses": 308
    }
   }
  }
