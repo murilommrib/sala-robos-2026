@@ -20,6 +20,11 @@ jobs:
         run: python3 -W ignore ao_vivo.py
       - name: Executor em ensaio (calcula as ordens que a Kraken precisaria; não envia nada)
         run: python3 -W ignore ensaio.py || true
+      - name: Executor na conta de DEMONSTRAÇÃO da Kraken (dinheiro fictício; só age com as chaves de demo)
+        env:
+          KRAKEN_DEMO_KEY: ${{ secrets.KRAKEN_DEMO_KEY }}
+          KRAKEN_DEMO_SECRET: ${{ secrets.KRAKEN_DEMO_SECRET }}
+        run: python3 -W ignore executor_demo.py || true
       - name: Guardar o estado no repositório
         run: |
           git config user.name "sala-robos"
