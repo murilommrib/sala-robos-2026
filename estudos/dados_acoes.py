@@ -30,8 +30,8 @@ class Tabelas(HTMLParser):
         a = dict(a)
         if tag == "table":
             if self.cur is not None: self.prof += 1
-            elif "wikitable" in (a.get("class") or ""):
-                self.cur = {"id": a.get("id"), "linhas": []}; self.prof = 0
+            else:
+                self.cur = {"id": a.get("id"), "classe": a.get("class"), "linhas": []}; self.prof = 0
         elif self.cur is not None and self.prof == 0 and tag == "tr": self.lin = []
         elif self.cur is not None and self.prof == 0 and tag in ("td", "th") and self.lin is not None: self.cel = []
 
@@ -70,7 +70,8 @@ def main():
         p = Tabelas(); p.feed(get(WIKI)); T = p.t
     except Exception as e:
         res["erro_wikipedia"] = str(e)[:200]; json.dump(res, open(OUT, "w"), ensure_ascii=False, indent=1); return
-    res["tabelas"] = [{"id": x["id"], "linhas": len(x["linhas"]), "cabecalho": x["linhas"][:3]} for x in T]
+    res["tabelas"] = [{"id": x["id"], "classe": x["classe"], "linhas": len(x["linhas"]), "cabecalho": x["linhas"][:3]} for x in T]
+    T = [x for x in T if len(x["linhas"]) > 20]          # só as tabelas grandes: lista atual e mudanças
     atuais = [l[0] for l in (T[0]["linhas"][1:] if T else []) if l]
     mud = []; data = None
     for l in (T[1]["linhas"] if len(T) > 1 else []):
@@ -88,6 +89,15 @@ def main():
     res["sp500"] = {"atuais": len(atuais), "mudancas_listadas": len(mud),
                     "mudancas_por_ano": dict(sorted(anos.items())),
                     "mais_antiga": mud[-1]["data"] if mud else None}
+    # fonte alternativa: lista histórica do S&P 500 num repositório público (fja05680/sp500)
+    alt = {}
+    for nome, u in (("api_repo", "https://api.github.com/repos/fja05680/sp500/contents"),):
+        try:
+            itens = json.loads(get(u))
+            alt[nome] = [x.get("name") for x in itens][:40]
+        except Exception as e:
+            alt[nome] = "erro: " + str(e)[:80]
+    res["fonte_alternativa"] = alt
     saidas = [m for m in mud if m["saiu"] and re.search(r"20(1[5-9]|2\d)", m["data"])]
     random.seed(7)
     amostra_s = random.sample(saidas, min(60, len(saidas)))
