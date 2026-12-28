@@ -22,28 +22,28 @@ def get(url, timeout=30):
 
 
 class Tabelas(HTMLParser):
-    """Guarda as linhas das tabelas com id (constituents, changes)."""
+    """Guarda as linhas de todas as tabelas "wikitable", na ordem (1a = lista atual, 2a = mudanças)."""
     def __init__(self):
-        super().__init__(); self.t = {}; self.id = None; self.prof = 0; self.lin = None; self.cel = None
+        super().__init__(); self.t = []; self.cur = None; self.prof = 0; self.lin = None; self.cel = None
 
     def handle_starttag(self, tag, a):
         a = dict(a)
         if tag == "table":
-            if self.id: self.prof += 1
-            elif a.get("id") in ("constituents", "changes"):
-                self.id = a["id"]; self.prof = 0; self.t[self.id] = []
-        elif self.id and tag == "tr": self.lin = []
-        elif self.id and tag in ("td", "th") and self.lin is not None: self.cel = []
+            if self.cur is not None: self.prof += 1
+            elif "wikitable" in (a.get("class") or ""):
+                self.cur = {"id": a.get("id"), "linhas": []}; self.prof = 0
+        elif self.cur is not None and self.prof == 0 and tag == "tr": self.lin = []
+        elif self.cur is not None and self.prof == 0 and tag in ("td", "th") and self.lin is not None: self.cel = []
 
     def handle_endtag(self, tag):
-        if not self.id: return
+        if self.cur is None: return
         if tag == "table":
             if self.prof: self.prof -= 1
-            else: self.id = None
+            else: self.t.append(self.cur); self.cur = None
         elif tag in ("td", "th") and self.cel is not None:
             self.lin.append(" ".join("".join(self.cel).split())); self.cel = None
         elif tag == "tr" and self.lin is not None:
-            if self.lin: self.t[self.id].append(self.lin)
+            if self.lin: self.cur["linhas"].append(self.lin)
             self.lin = None
 
     def handle_data(self, d):
@@ -70,11 +70,17 @@ def main():
         p = Tabelas(); p.feed(get(WIKI)); T = p.t
     except Exception as e:
         res["erro_wikipedia"] = str(e)[:200]; json.dump(res, open(OUT, "w"), ensure_ascii=False, indent=1); return
-    atuais = [l[0] for l in T.get("constituents", [])[1:] if l]
-    mud = []
-    for l in T.get("changes", [])[2:]:
-        if len(l) >= 5:
-            mud.append({"data": l[0], "entrou": l[1], "saiu": l[3]})
+    res["tabelas"] = [{"id": x["id"], "linhas": len(x["linhas"]), "cabecalho": x["linhas"][:3]} for x in T]
+    atuais = [l[0] for l in (T[0]["linhas"][1:] if T else []) if l]
+    mud = []; data = None
+    for l in (T[1]["linhas"] if len(T) > 1 else []):
+        if len(l) >= 6 and re.search(r"(?:19|20)\d\d", l[0]):
+            data = l[0]; ad, sa = l[1], l[3]
+        elif len(l) == 5 and data:                 # data em célula que ocupa várias linhas
+            ad, sa = l[0], l[2]
+        else:
+            continue
+        mud.append({"data": data, "entrou": ad, "saiu": sa})
     anos = {}
     for m in mud:
         y = re.search(r"(?:19|20)\d\d", m["data"])
