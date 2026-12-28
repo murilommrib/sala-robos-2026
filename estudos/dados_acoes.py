@@ -89,16 +89,27 @@ def main():
     res["sp500"] = {"atuais": len(atuais), "mudancas_listadas": len(mud),
                     "mudancas_por_ano": dict(sorted(anos.items())),
                     "mais_antiga": mud[-1]["data"] if mud else None}
-    # fonte alternativa: lista histórica do S&P 500 num repositório público (fja05680/sp500)
-    alt = {}
-    for nome, u in (("api_repo", "https://api.github.com/repos/fja05680/sp500/contents"),):
-        try:
-            itens = json.loads(get(u))
-            alt[nome] = [x.get("name") for x in itens][:40]
-        except Exception as e:
-            alt[nome] = "erro: " + str(e)[:80]
-    res["fonte_alternativa"] = alt
-    saidas = [m for m in mud if m["saiu"] and re.search(r"20(1[5-9]|2\d)", m["data"])]
+    # A Wikipedia não tem mais a tabela de mudanças: lista histórica num repositório público (fja05680/sp500)
+    import csv, io
+    saidas = []
+    try:
+        itens = {x["name"]: x for x in json.loads(get("https://api.github.com/repos/fja05680/sp500/contents"))}
+        iv = itens.get("S&P 500 Ticker Intervals.csv") or {}
+        txt = get(iv["download_url"], 60)
+        linhas = list(csv.reader(io.StringIO(txt)))
+        res["fonte_historica"] = {"repo": "github.com/fja05680/sp500", "arquivo": "S&P 500 Ticker Intervals.csv",
+                                  "cabecalho": linhas[0], "linhas": len(linhas) - 1, "exemplo": linhas[1:4]}
+        cab = [c.lower() for c in linhas[0]]
+        it = cab.index("ticker") if "ticker" in cab else 0
+        datas = [k for k, c in enumerate(cab) if "end" in c or "fim" in c]
+        ini = [k for k, c in enumerate(cab) if "start" in c]
+        res["fonte_historica"]["inicio_mais_antigo"] = min((l[ini[0]] for l in linhas[1:] if ini and l[ini[0]]), default=None)
+        for l in linhas[1:]:
+            fim = l[datas[0]] if datas else ""
+            if fim and re.match(r"20(1[5-9]|2\d)", fim):
+                saidas.append({"data": fim, "entrou": "", "saiu": l[it]})
+    except Exception as e:
+        res["fonte_historica"] = {"erro": str(e)[:200]}
     random.seed(7)
     amostra_s = random.sample(saidas, min(60, len(saidas)))
     rs = []
