@@ -1,9 +1,10 @@
 {
- "quando": "2026-12-28T09:57Z",
+ "quando": "2026-12-28T10:01Z",
  "aviso": "Estudo de dados; nenhuma ordem real.",
  "tabelas": [
   {
    "id": "constituents",
+   "classe": "wikitable sortable mw-collapsible sticky-header",
    "linhas": 504,
    "cabecalho": [
     [
@@ -37,6 +38,24 @@
      "1916"
     ]
    ]
+  },
+  {
+   "id": null,
+   "classe": "nowraplinks mw-collapsible mw-collapsed navbox-inner",
+   "linhas": 12,
+   "cabecalho": [
+    [
+     ".mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:\"[ \"}.mw-parser-output .navbar-brackets::after{margin-left:-0.125em;content:\" ]\"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}}vteS&P 500 companies"
+    ],
+    [
+     "Communication services",
+     "Alphabet Inc. AT&T Charter Communications Comcast EchoStar Fox Corporation Live Nation Entertainment Meta Platforms Netflix News Corp Omnicom Group Reddit Skydance T-Mobile Take-Two Interactive TKO Group Holdings Verizon The Walt Disney Company"
+    ],
+    [
+     "Consumer discretionary",
+     "Airbnb Amazon Aptiv AutoZone Best Buy Booking Holdings Carnival Carvana Chipotle Mexican Grill Darden Restaurants Deckers Brands Domino's DoorDash D. R. Horton eBay Expedia Group Ford Motor Company Garmin General Motors Genuine Parts Company Hasbro Hilton Worldwide Home Depot Las Vegas Sands Lennar Lowe's Lululemon Marriott International McDonald's MGM Resorts International Nike, Inc. Norwegian Cruise Line Holdings NVR, Inc. O'Reilly Auto Parts PulteGroup Ralph Lauren Corporation Ross Stores Royal Caribbean Group SharkNinja Starbucks Tapestry, Inc. Tesla, Inc. TJX Tractor Supply Company Ulta Beauty Williams-Sonoma, Inc. Wynn Resorts Yum! Brands"
+    ]
+   ]
   }
  ],
  "sp500": {
@@ -44,6 +63,22 @@
   "mudancas_listadas": 0,
   "mudancas_por_ano": {},
   "mais_antiga": null
+ },
+ "fonte_alternativa": {
+  "api_repo": [
+   ".gitignore",
+   "CLAUDE.md",
+   "LICENSE",
+   "README.md",
+   "S&P 500 Current Components.csv",
+   "S&P 500 Historical Components.csv",
+   "S&P 500 Ticker Intervals.csv",
+   "archive",
+   "inputs",
+   "notebooks",
+   "requirements.txt",
+   "wikipedia"
+  ]
  },
  "saidas_2015_2026": {
   "total": 0,
