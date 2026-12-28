@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-28T10:21Z",
  "carteira_sim_inicio": 517.7,
- "patrimonio_eur": 514.7028745883061,
+ "patrimonio_eur": 515.1527485840908,
  "qtd": {
   "PF_XBTUSD": -0.0025,
   "PF_ETHUSD": -0.043,
@@ -15,18 +15,18 @@
   "PF_TRXUSD": -26.0
  },
  "marca": {
-  "PF_XBTUSD": 48839.00604862407,
-  "PF_ETHUSD": 1565.78987364278,
-  "PF_BNBUSD": 461.72786319506,
-  "PF_XRPUSD": 0.76885400809,
-  "PF_ADAUSD": 0.12273617509,
-  "PF_LINKUSD": 7.48943108005,
-  "PF_LTCUSD": 39.70669559144,
-  "PF_DOGEUSD": 0.04719557952,
-  "PF_SOLUSD": 59.65869010296,
-  "PF_TRXUSD": 0.28437246664
+  "PF_XBTUSD": 48753.73821305972,
+  "PF_ETHUSD": 1561.5551510903,
+  "PF_BNBUSD": 461.02210607032,
+  "PF_XRPUSD": 0.76773373838,
+  "PF_ADAUSD": 0.12254706264,
+  "PF_LINKUSD": 7.47634848234,
+  "PF_LTCUSD": 39.63733297634,
+  "PF_DOGEUSD": 0.04715905107,
+  "PF_SOLUSD": 59.56230865272,
+  "PF_TRXUSD": 0.28435466845
  },
- "ult_t": 1798492867,
+ "ult_t": 1798493149,
  "chave": "2026-12-28|1798444800",
  "precisao": {
   "PF_XBTUSD": 4,
@@ -42,34 +42,34 @@
  },
  "prec_dia": "2026-12-28",
  "taxas_eur": 0.1426691878731123,
- "financ_eur": -0.002477568435747251,
+ "financ_eur": -0.0025435947097121317,
  "giro_eur": 266.15223633263054,
  "ordens": 10,
  "puladas": 0,
  "dias": {
   "2026-12-28": {
-   "ensaio_eur": 514.7,
+   "ensaio_eur": 515.15,
    "simulado_eur": 517.7
   }
  },
  "aviso": "Ensaio: nenhuma ordem é enviada; não há chave nem conta ligada.",
  "resumo": {
-  "atualizado": "2026-12-28T21:21Z",
-  "ensaio_eur": 514.7,
+  "atualizado": "2026-12-28T21:25Z",
+  "ensaio_eur": 515.15,
   "simulado_eur": 517.7,
-  "ensaio_pct": -0.58,
+  "ensaio_pct": -0.49,
   "simulado_pct": 0.0,
-  "diferenca_pp": -0.58,
+  "diferenca_pp": -0.49,
   "posicoes_usd": {
-   "PF_XBTUSD": -122.1,
-   "PF_ETHUSD": -67.33,
-   "PF_BNBUSD": -9.23,
-   "PF_XRPUSD": -20.76,
-   "PF_ADAUSD": -20.5,
-   "PF_LINKUSD": 5.99,
-   "PF_LTCUSD": 5.56,
-   "PF_DOGEUSD": -20.58,
-   "PF_SOLUSD": -7.76,
+   "PF_XBTUSD": -121.88,
+   "PF_ETHUSD": -67.15,
+   "PF_BNBUSD": -9.22,
+   "PF_XRPUSD": -20.73,
+   "PF_ADAUSD": -20.47,
+   "PF_LINKUSD": 5.98,
+   "PF_LTCUSD": 5.55,
+   "PF_DOGEUSD": -20.56,
+   "PF_SOLUSD": -7.74,
    "PF_TRXUSD": -7.39
   },
   "exposicao_bruta_x": 0.52,
