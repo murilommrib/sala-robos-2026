@@ -54,7 +54,7 @@ ROBOS = [
      "desc": "Igual ao Tendo, mas só revisa a carteira às segundas-feiras: compra as criptos acima da média de 50 dias e segura a semana toda.",
      "params": {"n": 50, "short": False, "weekly": True}, "teste": {"total_pct": 1656.7, "queda_pct": -48.6, "sharpe": 1.18, "periodo": "2020-2026"}},
     {"id": "calmo", "nome": "Calmo", "estrategia": "Cesta com volatilidade-alvo", "tipo": "diario",
-     "desc": "Segura as 10 criptos em partes iguais, mas diminui a posição quando o mercado fica agitado (alvo de 40% de volatilidade ao ano). Em observação: empatou com a referência no teste de custo dobrado.",
+     "desc": "Segura as 10 criptos em partes iguais, mas diminui a posição quando o mercado fica agitado (alvo de 40% de volatilidade ao ano). Em observação: empatou com a referência no teste de custo dobrado. CORTADO na avaliação do dia 60 (28/12/2026): estava em −30,6% desde o congelamento, abaixo do piso da faixa (−22,5%). Desde 29/12 fica em caixa, sem posição; a parte dele continua na conta da carteira e não é redistribuída.",
      "params": {"target": 0.4}, "teste": {"total_pct": 1315.0, "queda_pct": -55.5, "sharpe": 1.09, "periodo": "2020-2026"}},
     {"id": "gestor", "nome": "Gestor", "estrategia": "Divide o dinheiro entre os 4 aprovados", "tipo": "gestor",
      "desc": "Não escolhe moedas: reparte o dinheiro em partes iguais entre os 4 robôs aprovados nos testes (Tendo, Semanal, Calmo e Extremo) e fica com o resultado médio deles.",
@@ -234,12 +234,37 @@ CAPITAL_EXP = 100.0                         # experimentos: fora da carteira
 CAPITAL = CARTEIRA / len(OPERADORES)        # parte de cada robô operador
 SEMANAIS = ("semanal", "extremo")           # só mexem na carteira às segundas
 CODIGO = ("sala.py", "motor.py", "grafico.py", "ao_vivo.py")
+# robôs cortados numa avaliação do teste oficial: a partir deste dia ficam em caixa (CRITERIOS.md, seção 2)
+CORTES = {"calmo": "2026-12-29"}
 
 
 def cap0(r):
     if r["tipo"] == "experimento":
         return r.get("capital", CAPITAL_EXP)
     return CAPITAL_REF if r["tipo"] in ("gestor", "referencia") else CAPITAL
+
+
+def _dia_diario(r, atual, d, day, D, r_dia, FUND):
+    """Um dia de um robô diário: (retorno, pesos usados, giro, pesos depois da variação, dias com funding real)."""
+    segunda = d.weekday() == 0
+    if r["tipo"] == "referencia" and atual:
+        w = atual                           # comprar e segurar de verdade: não rebalanceia
+    elif r["id"] in SEMANAIS and atual and not segunda:
+        w = atual                           # segura a semana toda
+    else:
+        w = weights(r, day, D)
+    turn = sum(abs(w.get(c, 0) - atual.get(c, 0)) for c in set(w) | set(atual))
+    ret = sum(x * r_dia.get(c, 0.0) for c, x in w.items())
+    fund_real = 0
+    if r["tipo"] != "referencia":
+        for c, x in w.items():
+            if c in FUND and FUND[c]:
+                ret -= x * FUND[c].get(day, 0.0); fund_real += 1
+            else:
+                ret -= x * FUNDING_DAY      # comprado paga, vendido recebe
+    cost = (FEE if r["tipo"] != "referencia" else 0.0045) * turn
+    ret -= cost
+    return ret, w, turn, deriva(w, r_dia), fund_real
 
 
 def hash_codigo():
@@ -404,35 +429,31 @@ def processar_dias(state, vivo_estado=None):
                 state["precos"][c][day] = D[c][day][3]
         r_dia = {c: D[c][day][3] / D[c][prev][3] - 1 for c in COINS if day in D[c] and prev in D[c]}
         rets = {}
+        rets_regra = {}                        # retorno da regra de quem foi cortado (só para o Gestor)
         for r in ROBOS:
             extra = {}
             s = state["robos"][r["id"]]
             if r["tipo"] == "gestor":
                 ops = [k for k in ("tendo", "semanal", "calmo", "extremo") if k in rets]
-                ret = sum(rets[k] for k in ops) / len(ops) if ops else 0.0
+                ret = sum(rets_regra.get(k, rets[k]) for k in ops) / len(ops) if ops else 0.0
                 pos = "repartido entre Tendo, Semanal, Calmo e Extremo"
             elif r["tipo"] in ("diario", "referencia"):
-                atual = s["pesos"]                      # pesos já com a variação de ontem
-                segunda = d.weekday() == 0
-                if r["tipo"] == "referencia" and atual:
-                    w = atual                           # comprar e segurar de verdade: não rebalanceia
-                elif r["id"] in SEMANAIS and atual and not segunda:
-                    w = atual                           # segura a semana toda
+                corte = CORTES.get(r["id"])
+                if corte and day >= corte:
+                    # cortado numa avaliação (CRITERIOS.md, seção 2): zera a posição no fechamento
+                    # da véspera e fica em caixa. A regra continua calculada à parte só para o Gestor.
+                    if "pesos_regra" not in s:
+                        s["pesos_regra"] = dict(s["pesos"])
+                    ret_r, _, _, s["pesos_regra"], _ = _dia_diario(r, s["pesos_regra"], d, day, D, r_dia, FUND)
+                    rets_regra[r["id"]] = ret_r
+                    turn = sum(abs(x) for x in s["pesos"].values())
+                    w = {}
+                    ret = -FEE * turn
+                    s["pesos"] = {}
+                    pos = "cortado na avaliação de %s: em caixa (sem posição)" % corte
                 else:
-                    w = weights(r, day, D)
-                turn = sum(abs(w.get(c, 0) - atual.get(c, 0)) for c in set(w) | set(atual))
-                ret = sum(x * r_dia.get(c, 0.0) for c, x in w.items())
-                fund_real = 0
-                if r["tipo"] != "referencia":
-                    for c, x in w.items():
-                        if c in FUND and FUND[c]:
-                            ret -= x * FUND[c].get(day, 0.0); fund_real += 1
-                        else:
-                            ret -= x * FUNDING_DAY      # comprado paga, vendido recebe
-                cost = (FEE if r["tipo"] != "referencia" else 0.0045) * turn
-                ret -= cost
-                s["pesos"] = deriva(w, r_dia)
-                pos = describe(w) if r["tipo"] != "referencia" else "segurando as 10 criptos"
+                    ret, w, turn, s["pesos"], fund_real = _dia_diario(r, s["pesos"], d, day, D, r_dia, FUND)
+                    pos = describe(w) if r["tipo"] != "referencia" else "segurando as 10 criptos"
                 extra = {"comprado_pct": round(100 * sum(x for x in w.values() if x > 0), 1),
                          "vendido_pct": round(100 * sum(-x for x in w.values() if x < 0), 1),
                          "trocas_pct": round(100 * turn, 1)}
@@ -472,7 +493,9 @@ def processar_dias(state, vivo_estado=None):
     for r in ROBOS:
         if r["tipo"] in ("diario", "referencia"):
             s = state["robos"][r["id"]]
-            if r["tipo"] == "referencia" or (r["id"] in SEMANAIS and today.weekday() != 0):
+            if r["id"] in CORTES and hoje >= CORTES[r["id"]]:
+                ph[r["id"]] = {}
+            elif r["tipo"] == "referencia" or (r["id"] in SEMANAIS and today.weekday() != 0):
                 ph[r["id"]] = s["pesos"]
             else:
                 ph[r["id"]] = weights(r, hoje, D)

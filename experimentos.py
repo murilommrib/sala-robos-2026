@@ -80,7 +80,8 @@ def rodar(st_vivo, agora, congelado):
         fim = (ult + 3600) - (ult + 3600) % (3600 * tf)
         for t in range(fim - 3600 * tf * 6, fim, 3600 * tf):
             visto.setdefault("%d:%d" % (tf, t), agora)
-    corte = agora - 15 * 86400
+    corte = congelado - 86400                  # guarda tudo desde o congelamento (antes apagava após 15 dias e
+                                                # as velas antigas viravam "sinal perdido" a cada nova simulação)
     for k in [k for k, v in visto.items() if int(k.split(":")[1]) < corte]:
         del visto[k]
     inicio = SALA.ms(SALA.INICIO) // 1000
