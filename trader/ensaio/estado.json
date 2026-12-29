@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-28T10:21Z",
  "carteira_sim_inicio": 517.7,
- "patrimonio_eur": 515.5252544093479,
+ "patrimonio_eur": 515.5037403604356,
  "qtd": {
   "PF_XBTUSD": -0.0026,
   "PF_ETHUSD": 0.002,
@@ -15,18 +15,18 @@
   "PF_TRXUSD": -36.0
  },
  "marca": {
-  "PF_XBTUSD": 48537.30548058628,
-  "PF_ETHUSD": 1555.67421318614,
-  "PF_BNBUSD": 461.96535957231,
-  "PF_XRPUSD": 0.75917668736,
-  "PF_ADAUSD": 0.1235918015,
-  "PF_LINKUSD": 7.56868899408,
-  "PF_LTCUSD": 39.9398132073,
-  "PF_DOGEUSD": 0.04681962021,
-  "PF_SOLUSD": 59.6949318765,
-  "PF_TRXUSD": 0.28616413894
+  "PF_XBTUSD": 48540.76487602349,
+  "PF_ETHUSD": 1556.09767892628,
+  "PF_BNBUSD": 462.19416514362,
+  "PF_XRPUSD": 0.75917163802,
+  "PF_ADAUSD": 0.12357987334,
+  "PF_LINKUSD": 7.57112326271,
+  "PF_LTCUSD": 39.9343684182,
+  "PF_DOGEUSD": 0.0468480836,
+  "PF_SOLUSD": 59.70751607258,
+  "PF_TRXUSD": 0.28608564902
  },
- "ult_t": 1798539661,
+ "ult_t": 1798539949,
  "chave": "2026-12-29|None",
  "precisao": {
   "PF_XBTUSD": 4,
@@ -42,7 +42,7 @@
  },
  "prec_dia": "2026-12-29",
  "taxas_eur": 0.2790610804630419,
- "financ_eur": -0.010788746529124801,
+ "financ_eur": -0.010856469001273076,
  "giro_eur": 494.00816891962495,
  "ordens": 25,
  "puladas": 3,
@@ -52,27 +52,27 @@
    "simulado_eur": 517.7
   },
   "2026-12-29": {
-   "ensaio_eur": 515.53,
+   "ensaio_eur": 515.5,
    "simulado_eur": 518.07
   }
  },
  "aviso": "Ensaio: nenhuma ordem é enviada; não há chave nem conta ligada.",
  "resumo": {
-  "atualizado": "2026-12-29T10:21Z",
-  "ensaio_eur": 515.53,
+  "atualizado": "2026-12-29T10:25Z",
+  "ensaio_eur": 515.5,
   "simulado_eur": 518.07,
   "ensaio_pct": -0.42,
   "simulado_pct": 0.07,
   "diferenca_pp": -0.49,
   "posicoes_usd": {
-   "PF_XBTUSD": -126.2,
+   "PF_XBTUSD": -126.21,
    "PF_ETHUSD": 3.11,
    "PF_BNBUSD": -9.24,
    "PF_XRPUSD": -22.78,
    "PF_ADAUSD": -23.11,
    "PF_LINKUSD": 2.27,
    "PF_LTCUSD": 2.4,
-   "PF_DOGEUSD": -22.66,
+   "PF_DOGEUSD": -22.67,
    "PF_SOLUSD": -10.15,
    "PF_TRXUSD": -10.3
   },
