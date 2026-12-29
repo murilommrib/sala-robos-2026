@@ -1362,3 +1362,5 @@
 2026-12-29 18:40:52 Abertura NY NQ: saiu por alvo (+0.61%)
 2026-12-29 19:01:15 Candela ETH vela 2026-12-29T18:00Z: ordem limitada de VENDA a 1540.14
 2026-12-29 20:01:13 Candela ETH vela 2026-12-29T19:00Z: ordem limitada de VENDA a 1537.57
+2026-12-29 22:01:00 Candela ETH vela 2026-12-29T21:00Z: ordem expirou sem executar
+2026-12-29 22:01:00 Candela ETH vela 2026-12-29T21:00Z: executou venda a 1540.14
