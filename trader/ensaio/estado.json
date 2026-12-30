@@ -1,33 +1,33 @@
 {
  "inicio": "2026-12-28T10:21Z",
  "carteira_sim_inicio": 517.7,
- "patrimonio_eur": 517.97218195959,
+ "patrimonio_eur": 517.4485981234013,
  "qtd": {
   "PF_XBTUSD": -0.0026,
   "PF_ETHUSD": -0.044,
   "PF_BNBUSD": -0.02,
-  "PF_XRPUSD": -31.0,
+  "PF_XRPUSD": -30.0,
   "PF_ADAUSD": -187.0,
-  "PF_LINKUSD": 0.4,
-  "PF_LTCUSD": 0.06,
+  "PF_LINKUSD": 0.3,
+  "PF_LTCUSD": 0.05,
   "PF_DOGEUSD": -498.0,
   "PF_SOLUSD": -0.17,
-  "PF_TRXUSD": -35.0
+  "PF_TRXUSD": -36.0
  },
  "marca": {
-  "PF_XBTUSD": 48017.76475116237,
-  "PF_ETHUSD": 1535.88588675931,
-  "PF_BNBUSD": 456.47145033589,
-  "PF_XRPUSD": 0.74967088156,
-  "PF_ADAUSD": 0.12261201975,
-  "PF_LINKUSD": 7.40534965589,
-  "PF_LTCUSD": 39.37339123215,
-  "PF_DOGEUSD": 0.04622915961,
-  "PF_SOLUSD": 59.28176464063,
-  "PF_TRXUSD": 0.28611815185
+  "PF_XBTUSD": 48125.52034707382,
+  "PF_ETHUSD": 1538.78458139236,
+  "PF_BNBUSD": 456.88228813234,
+  "PF_XRPUSD": 0.75047435566,
+  "PF_ADAUSD": 0.12294472021,
+  "PF_LINKUSD": 7.40232267624,
+  "PF_LTCUSD": 39.43122722586,
+  "PF_DOGEUSD": 0.04627196264,
+  "PF_SOLUSD": 59.41061976167,
+  "PF_TRXUSD": 0.28643773589
  },
- "ult_t": 1798588548,
- "chave": "2026-12-29|1798578000",
+ "ult_t": 1798589018,
+ "chave": "2026-12-30|1798578000",
  "precisao": {
   "PF_XBTUSD": 4,
   "PF_ETHUSD": 3,
@@ -40,12 +40,12 @@
   "PF_TRXUSD": 0,
   "PF_BNBUSD": 2
  },
- "prec_dia": "2026-12-29",
- "taxas_eur": 0.38638163440122003,
- "financ_eur": -0.01899606603158872,
- "giro_eur": 696.1719579567185,
- "ordens": 32,
- "puladas": 7,
+ "prec_dia": "2026-12-30",
+ "taxas_eur": 0.38783355329012575,
+ "financ_eur": -0.01913508128031987,
+ "giro_eur": 698.2146473104758,
+ "ordens": 36,
+ "puladas": 9,
  "dias": {
   "2026-12-28": {
    "ensaio_eur": 514.71,
@@ -54,32 +54,36 @@
   "2026-12-29": {
    "ensaio_eur": 517.97,
    "simulado_eur": 518.07
+  },
+  "2026-12-30": {
+   "ensaio_eur": 517.45,
+   "simulado_eur": 521.41
   }
  },
  "aviso": "Ensaio: nenhuma ordem é enviada; não há chave nem conta ligada.",
  "resumo": {
-  "atualizado": "2026-12-29T23:55Z",
-  "ensaio_eur": 517.97,
-  "simulado_eur": 518.07,
-  "ensaio_pct": 0.05,
-  "simulado_pct": 0.07,
-  "diferenca_pp": -0.02,
+  "atualizado": "2026-12-30T00:03Z",
+  "ensaio_eur": 517.45,
+  "simulado_eur": 521.41,
+  "ensaio_pct": -0.05,
+  "simulado_pct": 0.72,
+  "diferenca_pp": -0.77,
   "posicoes_usd": {
-   "PF_XBTUSD": -124.85,
-   "PF_ETHUSD": -67.58,
-   "PF_BNBUSD": -9.13,
-   "PF_XRPUSD": -23.24,
-   "PF_ADAUSD": -22.93,
-   "PF_LINKUSD": 2.96,
-   "PF_LTCUSD": 2.36,
-   "PF_DOGEUSD": -23.02,
-   "PF_SOLUSD": -10.08,
-   "PF_TRXUSD": -10.01
+   "PF_XBTUSD": -125.13,
+   "PF_ETHUSD": -67.71,
+   "PF_BNBUSD": -9.14,
+   "PF_XRPUSD": -22.51,
+   "PF_ADAUSD": -22.99,
+   "PF_LINKUSD": 2.22,
+   "PF_LTCUSD": 1.97,
+   "PF_DOGEUSD": -23.04,
+   "PF_SOLUSD": -10.1,
+   "PF_TRXUSD": -10.31
   },
   "exposicao_bruta_x": 0.54,
   "taxas_eur": 0.39,
   "financiamento_eur": -0.02,
-  "ordens": 32,
-  "ordens_puladas": 7
+  "ordens": 36,
+  "ordens_puladas": 9
  }
 }
