@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-28T10:21Z",
  "carteira_sim_inicio": 517.7,
- "patrimonio_eur": 509.8688777463109,
+ "patrimonio_eur": 509.82648086980356,
  "qtd": {
   "PF_XBTUSD": -0.0023,
   "PF_ETHUSD": 0.042,
@@ -15,18 +15,18 @@
   "PF_TRXUSD": -35.0
  },
  "marca": {
-  "PF_XBTUSD": 49094.37712118137,
-  "PF_ETHUSD": 1584.21542166646,
-  "PF_BNBUSD": 460.21296259579,
-  "PF_XRPUSD": 0.73453314543,
-  "PF_ADAUSD": 0.12484374422,
-  "PF_LINKUSD": 7.38513993587,
-  "PF_LTCUSD": 40.01278512706,
-  "PF_DOGEUSD": 0.04609288626,
-  "PF_SOLUSD": 59.2442175147,
-  "PF_TRXUSD": 0.28585842804
+  "PF_XBTUSD": 49127.2279173576,
+  "PF_ETHUSD": 1585.01626379275,
+  "PF_BNBUSD": 460.34576629693,
+  "PF_XRPUSD": 0.73422200629,
+  "PF_ADAUSD": 0.12487175309,
+  "PF_LINKUSD": 7.38346126064,
+  "PF_LTCUSD": 39.94880982169,
+  "PF_DOGEUSD": 0.0460893115,
+  "PF_SOLUSD": 59.2521878638,
+  "PF_TRXUSD": 0.28586265206
  },
- "ult_t": 1798735556,
+ "ult_t": 1798735853,
  "chave": "2026-12-31|1798686000",
  "precisao": {
   "PF_XBTUSD": 4,
@@ -42,7 +42,7 @@
  },
  "prec_dia": "2026-12-31",
  "taxas_eur": 0.5621952251561548,
- "financ_eur": -0.10112817287437373,
+ "financ_eur": -0.10098726297236632,
  "giro_eur": 981.6485422494897,
  "ordens": 58,
  "puladas": 13,
@@ -60,23 +60,23 @@
    "simulado_eur": 521.41
   },
   "2026-12-31": {
-   "ensaio_eur": 509.87,
+   "ensaio_eur": 509.83,
    "simulado_eur": 512.8
   }
  },
  "aviso": "Ensaio: nenhuma ordem é enviada; não há chave nem conta ligada.",
  "resumo": {
-  "atualizado": "2026-12-31T16:45Z",
-  "ensaio_eur": 509.87,
+  "atualizado": "2026-12-31T16:50Z",
+  "ensaio_eur": 509.83,
   "simulado_eur": 512.8,
-  "ensaio_pct": -1.51,
+  "ensaio_pct": -1.52,
   "simulado_pct": -0.95,
   "diferenca_pp": -0.57,
   "posicoes_usd": {
-   "PF_XBTUSD": -112.92,
-   "PF_ETHUSD": 66.54,
-   "PF_BNBUSD": -9.2,
-   "PF_XRPUSD": -21.3,
+   "PF_XBTUSD": -112.99,
+   "PF_ETHUSD": 66.57,
+   "PF_BNBUSD": -9.21,
+   "PF_XRPUSD": -21.29,
    "PF_ADAUSD": -22.1,
    "PF_LINKUSD": 2.22,
    "PF_LTCUSD": 2.4,
