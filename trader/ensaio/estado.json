@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-28T10:21Z",
  "carteira_sim_inicio": 517.7,
- "patrimonio_eur": 507.9711676122136,
+ "patrimonio_eur": 507.9999014822852,
  "qtd": {
   "PF_XBTUSD": -0.0024,
   "PF_ETHUSD": 0.018,
@@ -15,18 +15,18 @@
   "PF_TRXUSD": -35.0
  },
  "marca": {
-  "PF_XBTUSD": 48911.8221669581,
-  "PF_ETHUSD": 1610.63148176369,
-  "PF_BNBUSD": 462.6479765399,
-  "PF_XRPUSD": 0.74991142077,
-  "PF_ADAUSD": 0.1274830366,
-  "PF_LINKUSD": 7.51641530262,
-  "PF_LTCUSD": 40.41388563583,
-  "PF_DOGEUSD": 0.04601315366,
-  "PF_SOLUSD": 60.56370763154,
-  "PF_TRXUSD": 0.28657671009
+  "PF_XBTUSD": 48904.68707067534,
+  "PF_ETHUSD": 1610.80558572498,
+  "PF_BNBUSD": 462.45054800965,
+  "PF_XRPUSD": 0.75046594389,
+  "PF_ADAUSD": 0.12736539678,
+  "PF_LINKUSD": 7.51595510027,
+  "PF_LTCUSD": 40.39500327438,
+  "PF_DOGEUSD": 0.04601102074,
+  "PF_SOLUSD": 60.56253038041,
+  "PF_TRXUSD": 0.28652960609
  },
- "ult_t": 1798830076,
+ "ult_t": 1798830345,
  "chave": "2027-01-01|None",
  "precisao": {
   "PF_XBTUSD": 4,
@@ -42,7 +42,7 @@
  },
  "prec_dia": "2027-01-01",
  "taxas_eur": 0.7225807973897862,
- "financ_eur": -0.1069943035292583,
+ "financ_eur": -0.10684187150562598,
  "giro_eur": 1225.3397151613894,
  "ordens": 77,
  "puladas": 15,
@@ -64,24 +64,24 @@
    "simulado_eur": 512.8
   },
   "2027-01-01": {
-   "ensaio_eur": 507.97,
+   "ensaio_eur": 508.0,
    "simulado_eur": 513.67
   }
  },
  "aviso": "Ensaio: nenhuma ordem é enviada; não há chave nem conta ligada.",
  "resumo": {
-  "atualizado": "2027-01-01T19:01Z",
-  "ensaio_eur": 507.97,
+  "atualizado": "2027-01-01T19:05Z",
+  "ensaio_eur": 508.0,
   "simulado_eur": 513.67,
-  "ensaio_pct": -1.88,
+  "ensaio_pct": -1.87,
   "simulado_pct": -0.78,
   "diferenca_pp": -1.1,
   "posicoes_usd": {
-   "PF_XBTUSD": -117.39,
+   "PF_XBTUSD": -117.37,
    "PF_ETHUSD": 28.99,
    "PF_BNBUSD": -9.25,
-   "PF_XRPUSD": -21.75,
-   "PF_ADAUSD": -22.31,
+   "PF_XRPUSD": -21.76,
+   "PF_ADAUSD": -22.29,
    "PF_LINKUSD": 2.25,
    "PF_LTCUSD": 2.02,
    "PF_DOGEUSD": -21.86,
