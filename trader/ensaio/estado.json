@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-28T10:21Z",
  "carteira_sim_inicio": 517.7,
- "patrimonio_eur": 515.6348756526784,
+ "patrimonio_eur": 515.6250822331633,
  "qtd": {
   "PF_XBTUSD": -0.0027,
   "PF_ETHUSD": -0.041,
@@ -15,18 +15,18 @@
   "PF_TRXUSD": -37.0
  },
  "marca": {
-  "PF_XBTUSD": 47102.81323624665,
-  "PF_ETHUSD": 1528.8271916966,
-  "PF_BNBUSD": 449.35093624054,
-  "PF_XRPUSD": 0.72063710671,
-  "PF_ADAUSD": 0.11772757747,
-  "PF_LINKUSD": 7.08864358506,
-  "PF_LTCUSD": 38.4289738241,
-  "PF_DOGEUSD": 0.04380710005,
-  "PF_SOLUSD": 57.60737977728,
-  "PF_TRXUSD": 0.28281679505
+  "PF_XBTUSD": 47088.45379307162,
+  "PF_ETHUSD": 1529.34714610797,
+  "PF_BNBUSD": 449.42455644133,
+  "PF_XRPUSD": 0.72073534034,
+  "PF_ADAUSD": 0.11782042828,
+  "PF_LINKUSD": 7.092693322,
+  "PF_LTCUSD": 38.46203145671,
+  "PF_DOGEUSD": 0.04382090112,
+  "PF_SOLUSD": 57.57981041741,
+  "PF_TRXUSD": 0.2829642753
  },
- "ult_t": 1798890942,
+ "ult_t": 1798891282,
  "chave": "2027-01-02|1798884000",
  "precisao": {
   "PF_XBTUSD": 4,
@@ -42,7 +42,7 @@
  },
  "prec_dia": "2027-01-02",
  "taxas_eur": 0.8577068697076293,
- "financ_eur": -0.05165900079976519,
+ "financ_eur": -0.051399446588312525,
  "giro_eur": 1453.5576793233142,
  "ordens": 93,
  "puladas": 20,
@@ -74,23 +74,23 @@
  },
  "aviso": "Ensaio: nenhuma ordem é enviada; não há chave nem conta ligada.",
  "resumo": {
-  "atualizado": "2027-01-02T11:55Z",
+  "atualizado": "2027-01-02T12:01Z",
   "ensaio_eur": 515.63,
   "simulado_eur": 518.54,
   "ensaio_pct": -0.4,
   "simulado_pct": 0.16,
   "diferenca_pp": -0.56,
   "posicoes_usd": {
-   "PF_XBTUSD": -127.18,
-   "PF_ETHUSD": -62.68,
+   "PF_XBTUSD": -127.14,
+   "PF_ETHUSD": -62.7,
    "PF_BNBUSD": -8.99,
    "PF_XRPUSD": -22.34,
-   "PF_ADAUSD": -22.96,
+   "PF_ADAUSD": -22.97,
    "PF_LINKUSD": 1.42,
    "PF_LTCUSD": 1.92,
-   "PF_DOGEUSD": -21.9,
-   "PF_SOLUSD": -10.37,
-   "PF_TRXUSD": -10.46
+   "PF_DOGEUSD": -21.91,
+   "PF_SOLUSD": -10.36,
+   "PF_TRXUSD": -10.47
   },
   "exposicao_bruta_x": 0.53,
   "taxas_eur": 0.86,
